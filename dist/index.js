@@ -1,0 +1,11 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const productManager_1 = require("./productManager");
+const manager = new productManager_1.ProductManager();
+manager.createProduct({ id: 1, name: 'Laptop', price: 1000, category: 'Electronics' });
+manager.createProduct({ id: 2, name: 'Phone', price: 500, category: 'Electronics', description: 'Smartphone' });
+console.log(manager.getAllProducts());
+manager.updateProduct(2, { price: 600 });
+console.log(manager.getProductById(2));
+manager.deleteProduct(1);
+console.log(manager.getAllProducts());
